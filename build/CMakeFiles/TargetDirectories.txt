@@ -1,0 +1,6 @@
+C:/Cpp/final/BookLibrary_Enhanced/build/CMakeFiles/Library.dir
+C:/Cpp/final/BookLibrary_Enhanced/build/CMakeFiles/BookLibrary.dir
+C:/Cpp/final/BookLibrary_Enhanced/build/CMakeFiles/LibraryTests.dir
+C:/Cpp/final/BookLibrary_Enhanced/build/CMakeFiles/test.dir
+C:/Cpp/final/BookLibrary_Enhanced/build/CMakeFiles/edit_cache.dir
+C:/Cpp/final/BookLibrary_Enhanced/build/CMakeFiles/rebuild_cache.dir
